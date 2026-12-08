@@ -19,3 +19,7 @@
 
 درصورتی که سوالی داشتید من در خدمتم 
 # اوه راستی #FREEDUROV
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
